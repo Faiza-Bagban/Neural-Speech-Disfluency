@@ -1,0 +1,30 @@
+# python
+__pycache__/
+*.pyc
+venv/
+.env
+
+# data heavy
+data/raw/
+data/processed/
+data/splits/
+clips/
+outputs/
+*.wav
+*.csv
+
+# model/checkpoints
+*.pt
+*.pth
+*.ckpt
+*.bin
+runs/
+wandb/
+
+# ide
+.vscode/
+*.log
+
+# os junk
+.DS_Store
+Thumbs.db
