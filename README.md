@@ -1,4 +1,4 @@
-# DL FOR SPEECH DISFLUENCY
+# Deep Learning FOR SPEECH DISFLUENCY
 
 Deep learning system for stutter/disfluency detection + remediation in speech.
 
